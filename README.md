@@ -130,18 +130,6 @@ July 2025 – June 2029
 
 ---
 
-## 🐍 Contribution Journey
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shourya22836-max/shourya22836-max/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shourya22836-max/shourya22836-max/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/shourya22836-max/shourya22836-max/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
-
----
-
 ## 🤝 Let's Connect
 
 I'm interested in exploring AI technologies, collaborating on useful projects, and connecting with fellow developers.

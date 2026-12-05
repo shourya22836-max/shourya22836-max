@@ -87,16 +87,6 @@ A document-grounded AI application that answers questions using information from
 
 ---
 
-## 💼 Experience
-
-### AI Engineering Project Experience | International Client
-
-- Worked with an international client to understand requirements and deliver an AI solution.
-- Designed a document ingestion, retrieval, and generation pipeline using Python and LLM-based technologies.
-- Developed a Retrieval-Augmented Generation (RAG) agent to support document-grounded responses.
-
----
-
 ## 🏆 Achievements & Certification
 
 - 🏅 Secured a **Top 5 position** in the national-level **Productathon at IIIT Delhi**.

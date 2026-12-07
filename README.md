@@ -87,7 +87,7 @@ A document-grounded AI application that answers questions using information from
 
 ---
 
-## 🏆 Achievements & Certification
+## Achievements & Certification
 
 - 🏅 Secured a **Top 5 position** in the national-level **Productathon at IIIT Delhi**.
 - 📜 Completed the Udemy course **Full Stack Generative and Agentic AI with Python**.
@@ -95,7 +95,7 @@ A document-grounded AI application that answers questions using information from
 
 ---
 
-## 🎓 Education
+## Education
 
 **Bachelor of Technology (B.Tech), Computer Science and Engineering**
 
@@ -105,14 +105,14 @@ July 2025 – June 2029
 
 ---
 
-## 📊 GitHub Overview
+## GitHub Overview
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=shourya22836-max&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shourya22836-max&layout=compact&hide_border=true&theme=tokyonight" />
 </p>
 
-## 🔥 Contribution Streak
+## Contribution Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=shourya22836-max&theme=tokyonight&hide_border=true" />
@@ -120,7 +120,7 @@ July 2025 – June 2029
 
 ---
 
-## 🤝 Let's Connect
+## Let's Connect
 
 I'm interested in exploring AI technologies, collaborating on useful projects, and connecting with fellow developers.
 

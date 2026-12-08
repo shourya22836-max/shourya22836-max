@@ -134,5 +134,5 @@ I'm interested in exploring AI technologies, collaborating on useful projects, a
 </p>
 
 <p align="center">
-  <b>Building. Learning. Innovating with AI. 🚀</b>
+  <b>Building. Learning. Innovating with AI. </b>
 </p>
